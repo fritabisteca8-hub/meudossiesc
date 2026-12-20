@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Aprenda a preparar bolos doces com receitas detalhadas, ingredientes, modo de preparo, dicas de confeitaria e sugestões de coberturas.">
+<meta name="theme-color" content="#75412f">
+<title>Doce Forno | Receitas, Dicas e Segredos de Bolos</title>
+<style>
+:root{--brown:#70412f;--brown-dark:#43291f;--caramel:#bd805c;--peach:#f0c8ad;--cream:#fffaf5;--paper:#fff;--ink:#342720;--muted:#786b63;--line:#eadbd1;--soft:#f7eee8;--shadow:0 14px 38px rgba(65,38,25,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.75 Arial,Helvetica,sans-serif}img{max-width:100%;display:block}a{color:inherit;text-decoration:none}.container{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(255,250,245,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{font:700 27px Georgia,serif;color:var(--brown)}.brand span{color:var(--caramel)}nav{display:flex;align-items:center;gap:25px;font-size:14px;color:#5f4b40}nav a:hover{color:var(--caramel)}.nav-cta{background:var(--brown);color:#fff;padding:10px 17px;border-radius:24px}.menu-btn{display:none;border:0;background:none;font-size:27px;color:var(--brown);cursor:pointer}
+.hero{min-height:560px;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,rgba(35,22,16,.83),rgba(48,27,18,.35)),url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1900&q=85') center/cover}.hero-content{padding:85px 0;max-width:690px}.kicker{text-transform:uppercase;letter-spacing:2.4px;font-size:12px;font-weight:700;color:var(--caramel)}.hero .kicker{color:#f4c7a9}.hero h1{font:700 clamp(42px,6.5vw,70px)/1.07 Georgia,serif;margin:17px 0 20px}.hero p{font-size:18px;line-height:1.8;color:#fff2e9;max-width:620px;margin:0 0 28px}.btn{display:inline-block;background:var(--caramel);color:#251811;border:0;border-radius:28px;padding:13px 23px;font-weight:700;cursor:pointer;transition:.2s}.btn:hover{background:#d69a75;transform:translateY(-2px)}.btn.light{background:#fff;color:var(--brown)}.hero-note{display:flex;gap:22px;flex-wrap:wrap;margin-top:32px;color:#f8e9df;font-size:13px}.hero-note span{display:flex;align-items:center;gap:7px}
+.section{padding:78px 0}.section.soft{background:var(--soft)}.section-head{text-align:center;max-width:760px;margin:0 auto 38px}.section-head .kicker{color:var(--caramel)}h2{font:700 clamp(30px,4vw,43px)/1.2 Georgia,serif;color:var(--brown-dark);margin:10px 0 14px}.section-head p{color:var(--muted);margin:0}.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}.intro-grid img{width:100%;height:390px;object-fit:cover;border-radius:20px;box-shadow:var(--shadow)}.intro-copy p{color:var(--muted)}.intro-copy h2{margin-top:8px}.intro-points{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:25px}.point{background:white;padding:16px;border:1px solid var(--line);border-radius:12px;font-size:14px}.point strong{display:block;color:var(--brown);margin-bottom:3px}
+.search-wrap{max-width:700px;margin:0 auto 22px;display:flex;gap:10px}.search-wrap input{flex:1;min-width:0;border:1px solid var(--line);border-radius:28px;padding:14px 19px;font-size:15px;background:white;outline:none}.search-wrap input:focus{border-color:var(--caramel);box-shadow:0 0 0 3px #f2dfd2}.filters{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:0 auto 34px}.filter{border:1px solid var(--line);border-radius:24px;padding:9px 17px;background:#fff;color:var(--brown);cursor:pointer}.filter.active,.filter:hover{background:var(--brown);color:white;border-color:var(--brown)}
+.recipe-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.recipe-card{background:white;border:1px solid #f0e5de;border-radius:17px;overflow:hidden;box-shadow:var(--shadow);transition:.25s}.recipe-card:hover{transform:translateY(-5px)}.recipe-card img{height:220px;width:100%;object-fit:cover}.recipe-body{padding:21px}.recipe-tag{font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:var(--caramel);font-weight:700}.recipe-body h3{font:700 23px Georgia,serif;color:var(--brown-dark);margin:6px 0}.recipe-body p{font-size:14px;color:var(--muted);margin:0 0 15px}.recipe-meta{display:flex;gap:15px;flex-wrap:wrap;font-size:12px;color:#806f65;margin-bottom:16px}.recipe-card button{width:100%;border:1px solid #d8b8a6;background:white;color:var(--brown);border-radius:25px;padding:10px;font-weight:700;cursor:pointer}.recipe-card button:hover{background:var(--brown);color:#fff}.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:35px}
+.feature-band{background:var(--brown-dark);color:white;padding:55px 0}.feature-band .inner{display:grid;grid-template-columns:1fr auto;gap:35px;align-items:center}.feature-band h2{color:white;margin:0 0 10px}.feature-band p{color:#e8d7ce;margin:0;max-width:720px}
+.guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.guide{background:white;border:1px solid var(--line);border-radius:15px;padding:25px}.guide .icon{font-size:30px}.guide h3{font:700 20px Georgia,serif;color:var(--brown);margin:9px 0}.guide p{font-size:14px;color:var(--muted);margin:0}
+.steps-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:45px;align-items:start}.steps-layout img{width:100%;height:440px;object-fit:cover;border-radius:18px}.steps-list{counter-reset:step}.steps-list article{position:relative;padding:0 0 22px 58px;margin-bottom:18px;border-bottom:1px solid var(--line)}.steps-list article:before{counter-increment:step;content:counter(step);position:absolute;left:0;top:0;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#f0dfd4;color:var(--brown);font-weight:700}.steps-list h3{font:700 19px Georgia,serif;color:var(--brown);margin:0 0 5px}.steps-list p{font-size:14px;color:var(--muted);margin:0}
+.faq{max-width:850px;margin:auto}.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:17px 20px;margin-bottom:12px}.faq summary{font-weight:700;color:var(--brown);cursor:pointer}.faq details p{color:var(--muted);font-size:14px;margin:12px 0 0}
+.closing{background:#f2e2d7;padding:65px 0;text-align:center}.closing p{max-width:700px;margin:0 auto 23px;color:#6e5d53}
+footer{background:#33231c;color:#e9d9cf;padding:45px 0 22px}.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:35px}.footer-brand{font:700 26px Georgia,serif;color:#fff}.footer-grid p,.footer-grid a{font-size:13px;color:#cdbbb0}.footer-grid h3{font:700 17px Georgia,serif;color:#fff;margin:0 0 12px}.footer-links{display:grid;gap:7px}.copyright{border-top:1px solid #5b463b;margin-top:30px;padding-top:17px;text-align:center;font-size:12px;color:#bda99d}
+.modal{display:none;position:fixed;inset:0;background:rgba(25,16,12,.72);z-index:50;padding:20px;overflow:auto}.modal.show{display:flex;align-items:center;justify-content:center}.modal-card{background:#fffaf6;width:min(760px,100%);border-radius:18px;padding:30px;position:relative;max-height:92vh;overflow:auto}.close{position:absolute;right:17px;top:10px;border:0;background:none;font-size:30px;color:var(--brown);cursor:pointer}.modal-card h2{padding-right:30px}.modal-card h3{font:700 20px Georgia,serif;color:var(--brown);margin:22px 0 7px}.modal-card li{padding:3px 0;color:#5f5149}.modal-info{background:#f3e5dc;padding:12px 15px;border-radius:10px;font-size:13px;color:#6b5144}
+@media(max-width:850px){nav{gap:14px}.recipe-grid{grid-template-columns:repeat(2,1fr)}.intro-grid,.steps-layout{grid-template-columns:1fr}.intro-grid img{height:300px}.steps-layout img{height:300px}.guide-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.nav{height:67px}.menu-btn{display:block}nav{display:none;position:absolute;top:67px;left:0;right:0;background:var(--cream);padding:18px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.nav-cta{display:none}.hero{min-height:540px}.hero-content{padding:65px 0}.hero p{font-size:16px}.section{padding:58px 0}.recipe-grid,.guide-grid{grid-template-columns:1fr}.recipe-card img{height:230px}.search-wrap{flex-direction:column}.search-wrap .btn{width:100%}.intro-points{grid-template-columns:1fr}.feature-band .inner{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr;gap:22px}.modal-card{padding:24px 19px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="container nav">
+  <a class="brand" href="#inicio">Doce<span>Forno</span> 🍰</a>
+  <button class="menu-btn" aria-label="Abrir menu" onclick="toggleMenu()">☰</button>
+  <nav id="menu"><a href="#inicio">Início</a><a href="#sobre">Nossa proposta</a><a href="#receitas">Receitas</a><a href="#aprenda">Aprenda</a><a href="#duvidas">Dúvidas</a></nav>
+  <a class="nav-cta" href="#receitas">Ver receitas</a>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+ <div class="container hero-content">
+  <div class="kicker">Receitas, carinho e bons momentos</div>
+  <h1>Todo dia fica mais doce com um bolo feito em casa.</h1>
+  <p>Descubra receitas de bolos doces para diferentes ocasiões, aprenda técnicas simples de preparo e encontre inspiração para deixar sua cozinha ainda mais saborosa.</p>
+  <a class="btn" href="#receitas">Descobrir receitas</a>
+  <div class="hero-note"><span>✓ Instruções passo a passo</span><span>✓ Ingredientes do dia a dia</span><span>✓ Dicas para acertar na massa</span></div>
+ </div>
+</section>
+
+<section class="section" id="sobre">
+ <div class="container intro-grid">
+  <div class="intro-copy">
+   <div class="kicker">Bem-vindo ao Doce Forno</div>
+   <h2>Um espaço para quem ama preparar e compartilhar doces.</h2>
+   <p>Um bolo caseiro pode transformar uma pausa simples em um momento especial. O cheirinho que sai do forno, a mesa reunida e a primeira fatia são parte da alegria de cozinhar.</p>
+   <p>Por aqui, você encontra sugestões de receitas tradicionais e combinações que fazem sucesso. Cada preparo apresenta uma lista de ingredientes e um modo de fazer organizado para ajudar você a acompanhar todas as etapas com tranquilidade.</p>
+   <p>Não importa se você está começando agora ou se já tem experiência na cozinha: escolha uma receita, leia as instruções antes de começar e aproveite o processo.</p>
+   <div class="intro-points"><div class="point"><strong>Receitas acessíveis</strong>Opções com ingredientes comuns e fáceis de encontrar.</div><div class="point"><strong>Preparo explicado</strong>Etapas organizadas para facilitar a execução.</div></div>
+  </div>
+  <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=1100&q=85" alt="Bolos e doces preparados para compartilhar" loading="lazy">
+ </div>
+</section>
+
+<section class="section soft" id="receitas">
+ <div class="container">
+  <div class="section-head"><div class="kicker">Nosso caderno de receitas</div><h2>Encontre o bolo ideal para o seu momento</h2><p>Explore sabores clássicos, receitas com frutas e opções especiais. Clique em “Ver receita” para conferir os ingredientes e o preparo completo.</p></div>
+  <div class="search-wrap"><input id="search" type="search" placeholder="Digite o nome do bolo ou um ingrediente..." aria-label="Buscar receitas"><button class="btn" onclick="filterRecipes()">Buscar receita</button></div>
+  <div class="filters">
+   <button class="filter active" data-category="todos">Todas as receitas</button><button class="filter" data-category="chocolate">Chocolate</button><button class="filter" data-category="frutas">Com frutas</button><button class="filter" data-category="classicos">Clássicos</button><button class="filter" data-category="especiais">Especiais</button>
+  </div>
+  <div class="recipe-grid" id="recipeGrid">
+   <article class="recipe-card" data-category="chocolate" data-search="chocolate cacau brigadeiro cobertura bolo fofinho">
+    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85" alt="Bolo de chocolate com cobertura" loading="lazy"><div class="recipe-body"><div class="recipe-tag">Favorito • Chocolate</div><h3>Bolo de chocolate fofinho</h3><p>Uma massa macia, com sabor marcante de chocolate. Fica deliciosa servida pura ou acompanhada de uma cobertura cremosa.</p><div class="recipe-meta"><span>◷ 50 min</span><span>♧ 10 porções</span><span>Fácil</span></div><button onclick="openRecipe('chocolate')">Ver ingredientes e preparo</button></div>
+   </article>
+   <article class="recipe-card" data-category="frutas" data-search="cenoura chocolate cobertura bolo caseiro">
+    <img src="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?auto=format&fit=crop&w=900&q=85" alt="Bolo de cenoura caseiro" loading="lazy"><div class="recipe-body"><div class="recipe-tag">Clássico brasileiro</div><h3>Bolo de cenoura</h3><p>Colorido, macio e muito querido. A cenoura deixa a massa úmida e combina perfeitamente com uma cobertura de chocolate.</p><div class="recipe-meta"><span>◷ 55 min</span><span>♧ 12 porções</span><span>Fácil</span></div><button onclick="openRecipe('cenoura')">Ver ingredientes e preparo</button></div>
+   </article>
+   <article class="recipe-card" data-category="classicos" data-search="fubá erva doce café bolo simples">
+    <img src="https://images.unsplash.com/photo-1607958996333-41aef7caefaa?auto=format&fit=crop&w=900&q=85" alt="Bolo caseiro para o café" loading="lazy"><div class="recipe-body"><div class="recipe-tag">Para o café da tarde</div><h3>Bolo de fubá simples</h3><p>Uma receita com sabor de tradição, textura delicada e preparo descomplicado. Pode ganhar um toque de erva-doce.</p><div class="recipe-meta"><span>◷ 45 min</span><span>♧ 10 porções</span><span>Fácil</span></div><button onclick="openRecipe('fuba')">Ver ingredientes e preparo</button></div>
+   </article>
+   <article class="recipe-card" data-category="frutas" data-search="laranja suco raspas cítrico bolo">
+    <img src="https://images.unsplash.com/photo-1542826438-bd32f43d626f?auto=format&fit=crop&w=900&q=85" alt="Bolo doce com frutas" loading="lazy"><div class="recipe-body"><div class="recipe-tag">Com fruta • Cítrico</div><h3>Bolo de laranja</h3><p>Leve e perfumado, preparado com suco natural. Uma boa escolha para quem gosta de sabores delicados e refrescantes.</p><div class="recipe-meta"><span>◷ 45 min</span><span>♧ 10 porções</span><span>Fácil</span></div><button onclick="openRecipe('laranja')">Ver ingredientes e preparo</button></div>
+   </article>
+   <article class="recipe-card" data-category="especiais" data-search="coco leite de coco leite condensado bolo gelado">
+    <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?auto=format&fit=crop&w=900&q=85" alt="Bolo doce decorado" loading="lazy"><div class="recipe-body"><div class="recipe-tag">Especial • Geladinho</div><h3>Bolo gelado de coco</h3><p>Massa macia com calda cremosa e coco ralado. Depois de algumas horas na geladeira, fica ainda mais gostoso.</p><div class="recipe-meta"><span>◷ 1h 10 min</span><span>♧ 12 porções</span><span>Intermediário</span></div><button onclick="openRecipe('coco')">Ver ingredientes e preparo</button></div>
+   </article>
+   <article class="recipe-card" data-category="classicos" data-search="milho verde fubá liquidificador bolo">
+    <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=85" alt="Bolo caseiro doce" loading="lazy"><div class="recipe-body"><div class="recipe-tag">Prático • Liquidificador</div><h3>Bolo de milho</h3><p>Uma opção prática para o lanche, com sabor suave de milho e preparo rápido no liquidificador.</p><div class="recipe-meta"><span>◷ 50 min</span><span>♧ 10 porções</span><span>Fácil</span></div><button onclick="openRecipe('milho')">Ver ingredientes e preparo</button></div>
+   </article>
+  </div>
+  <p class="empty" id="noResults" hidden>Nenhuma receita encontrada. Experimente buscar por outro ingrediente ou escolha uma categoria diferente.</p>
+ </div>
+</section>
+
+<section class="feature-band"><div class="container inner"><div><h2>O segredo de uma boa receita começa antes de ligar o forno.</h2><p>Leia todo o modo de preparo, separe os ingredientes e confira o tamanho da forma. Essa pequena organização ajuda a evitar imprevistos e deixa o momento de cozinhar muito mais agradável.</p></div><a class="btn light" href="#aprenda">Conferir dicas</a></div></section>
+
+<section class="section" id="aprenda">
+ <div class="container">
+  <div class="section-head"><div class="kicker">Aprenda com cada preparo</div><h2>Dicas que ajudam a melhorar seus bolos</h2><p>Pequenos cuidados com os ingredientes, a mistura e o forno podem contribuir para uma massa mais uniforme e um resultado saboroso.</p></div>
+  <div class="guide-grid">
+   <article class="guide"><div class="icon">⚖️</div><h3>Respeite as medidas</h3><p>Use xícaras e colheres medidoras sempre que possível. Quantidades muito diferentes das indicadas podem alterar a textura da massa.</p></article>
+   <article class="guide"><div class="icon">🥣</div><h3>Separe tudo primeiro</h3><p>Deixe os ingredientes organizados na bancada e confira se não está faltando nada. Assim, você acompanha a receita sem interrupções.</p></article>
+   <article class="guide"><div class="icon">🌡️</div><h3>Observe a temperatura</h3><p>Quando a receita pedir, utilize ovos, leite e manteiga em temperatura ambiente. Isso facilita a mistura dos ingredientes.</p></article>
+   <article class="guide"><div class="icon">🫧</div><h3>Misture com cuidado</h3><p>Depois de adicionar a farinha, evite bater a massa em excesso. Incorpore o fermento delicadamente, seguindo a orientação da receita.</p></article>
+   <article class="guide"><div class="icon">🔥</div><h3>Preaqueça o forno</h3><p>Preaqueça o forno conforme indicado e evite abrir a porta nos primeiros minutos. Mudanças bruscas de temperatura podem afetar o crescimento.</p></article>
+   <article class="guide"><div class="icon">🍰</div><h3>Espere o momento certo</h3><p>Faça o teste do palito no centro do bolo. Depois de assado, aguarde alguns minutos antes de desenformar para evitar que quebre.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="section soft">
+ <div class="container steps-layout">
+  <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1000&q=85" alt="Bancada organizada para preparar uma receita" loading="lazy">
+  <div><div class="kicker">Organização na cozinha</div><h2>Como se preparar para fazer um bolo</h2><p style="color:var(--muted)">Antes de começar, vale seguir uma sequência simples. Ela ajuda a manter a bancada organizada e torna cada etapa mais fácil de acompanhar.</p>
+   <div class="steps-list">
+    <article><h3>Leia a receita inteira</h3><p>Confira os ingredientes, as quantidades, o tamanho da forma, a temperatura do forno e o tempo aproximado.</p></article>
+    <article><h3>Separe e meça os ingredientes</h3><p>Coloque cada ingrediente em recipientes separados. Verifique a validade e as condições de armazenamento.</p></article>
+    <article><h3>Prepare a forma e o forno</h3><p>Unte e enfarinhe a forma quando necessário e preaqueça o forno na temperatura indicada.</p></article>
+    <article><h3>Siga a ordem do preparo</h3><p>Respeite a sequência de mistura e observe a consistência descrita. Acrescente o fermento no momento indicado.</p></article>
+    <article><h3>Respeite o tempo de descanso</h3><p>Após assar, deixe o bolo amornar antes de desenformar. Espere esfriar completamente antes de colocar coberturas sensíveis ao calor.</p></article>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="duvidas">
+ <div class="container"><div class="section-head"><div class="kicker">Perguntas frequentes</div><h2>Dúvidas comuns sobre bolos</h2><p>Algumas respostas rápidas para ajudar durante o preparo das suas receitas.</p></div>
+  <div class="faq">
+   <details><summary>Como saber se o bolo está assado?</summary><p>Observe se a superfície está firme e levemente dourada. Espete um palito no centro: se sair sem massa crua grudada, o bolo provavelmente está pronto. Siga também o tempo indicado na receita.</p></details>
+   <details><summary>Posso substituir um ingrediente?</summary><p>Depende da função do ingrediente na receita. Algumas substituições alteram a umidade, o sabor e a estrutura. Para melhores resultados, faça substituições apenas quando houver uma orientação confiável para aquela receita.</p></details>
+   <details><summary>Por que devo preaquecer o forno?</summary><p>O preaquecimento ajuda a massa a começar a assar na temperatura prevista pela receita, contribuindo para um crescimento mais uniforme.</p></details>
+   <details><summary>Quando devo colocar a cobertura?</summary><p>Na maioria dos casos, é melhor esperar o bolo esfriar ou ficar morno, conforme a cobertura escolhida. Isso evita que ela derreta ou escorra em excesso.</p></details>
+   <details><summary>Como conservar o bolo depois de pronto?</summary><p>Guarde em recipiente limpo e bem fechado. Bolos com recheios ou coberturas que levam ingredientes perecíveis devem ser mantidos refrigerados e consumidos conforme a conservação adequada desses ingredientes.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="closing"><div class="container"><div class="kicker">Seu próximo momento doce</div><h2>Escolha uma receita e coloque a mão na massa.</h2><p>Experimente novos sabores, compartilhe o resultado com pessoas queridas e descubra como pequenos momentos na cozinha podem render boas lembranças.</p><a class="btn" href="#receitas">Escolher meu bolo</a></div></section>
+</main>
+
+<footer><div class="container"><div class="footer-grid">
+ <div><div class="footer-brand">DoceForno 🍰</div><p>Um espaço de inspiração para quem gosta de bolos, sobremesas e momentos especiais ao redor da mesa. Encontre ideias e aprenda um preparo de cada vez.</p></div>
+ <div><h3>Navegação</h3><div class="footer-links"><a href="#inicio">Página inicial</a><a href="#sobre">Nossa proposta</a><a href="#receitas">Todas as receitas</a><a href="#aprenda">Dicas de preparo</a></div></div>
+ <div><h3>Conteúdo</h3><p>Receitas caseiras, orientações gerais e sugestões culinárias. Os resultados podem variar conforme ingredientes, equipamentos e condições de preparo.</p></div>
+ </div><div class="copyright">© <span id="year"></span> Doce Forno. Todos os direitos reservados.</div></div></footer>
+
+<div class="modal" id="recipeModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" onclick="if(event.target===this)closeRecipe()"><div class="modal-card"><button class="close" aria-label="Fechar receita" onclick="closeRecipe()">×</button><div id="modalContent"></div></div></div>
+
+<script>
+const recipes={
+chocolate:{title:"Bolo de chocolate fofinho",time:"Aproximadamente 50 minutos",yield:"10 porções",ingredients:["2 xícaras de farinha de trigo","1 xícara de açúcar","1 xícara de chocolate em pó","3 ovos","1 xícara de leite","½ xícara de óleo","1 colher (sopa) de fermento químico"],steps:["Preaqueça o forno a 180 °C. Unte e enfarinhe uma forma média.","Em uma tigela, misture os ovos, o açúcar e o óleo até ficar uniforme.","Acrescente o leite e o chocolate em pó. Misture bem.","Adicione a farinha aos poucos, mexendo até obter uma massa homogênea.","Incorpore o fermento delicadamente, sem bater demais.","Despeje na forma e leve ao forno por cerca de 35 a 40 minutos. Faça o teste do palito antes de retirar.","Aguarde amornar para desenformar. Se desejar, sirva com uma cobertura de chocolate já preparada."],tip:"Para um sabor mais intenso, escolha um chocolate em pó de boa qualidade. Cacau em pó pode deixar o resultado menos doce, então ajuste apenas se tiver experiência com a receita."},
+cenoura:{title:"Bolo de cenoura",time:"Aproximadamente 55 minutos",yield:"12 porções",ingredients:["3 cenouras médias descascadas e picadas","3 ovos","¾ de xícara de óleo","2 xícaras de açúcar","2½ xícaras de farinha de trigo","1 colher (sopa) de fermento químico"],steps:["Preaqueça o forno a 180 °C e unte uma forma média.","No liquidificador, bata a cenoura, os ovos e o óleo até obter uma mistura bem lisa.","Transfira para uma tigela e acrescente o açúcar.","Adicione a farinha aos poucos, misturando até não haver partes secas.","Junte o fermento e incorpore delicadamente.","Coloque a massa na forma e asse por aproximadamente 35 a 45 minutos.","Espere amornar antes de desenformar. Uma cobertura de chocolate combina muito bem com este bolo."],tip:"Bata a cenoura até ficar bem triturada. Pedaços grandes podem deixar a massa irregular. Evite aumentar demais a quantidade de cenoura para não alterar a estrutura."},
+fuba:{title:"Bolo de fubá simples",time:"Aproximadamente 45 minutos",yield:"10 porções",ingredients:["2 ovos","1½ xícara de açúcar","1 xícara de leite","½ xícara de óleo","1 xícara de fubá","1 xícara de farinha de trigo","1 colher (sopa) de fermento químico","Erva-doce a gosto (opcional)"],steps:["Preaqueça o forno a 180 °C e unte uma forma.","Em uma tigela, misture os ovos, o açúcar, o leite e o óleo.","Acrescente o fubá e a farinha de trigo, mexendo até formar uma massa uniforme.","Se desejar, adicione um pouco de erva-doce.","Incorpore o fermento delicadamente.","Despeje na forma e asse por cerca de 35 minutos, ou até dourar e passar no teste do palito.","Deixe amornar antes de desenformar e servir."],tip:"O fubá pode ter granulometrias diferentes. Para uma textura mais delicada, escolha fubá fino e misture bem os ingredientes secos."},
+laranja:{title:"Bolo de laranja",time:"Aproximadamente 45 minutos",yield:"10 porções",ingredients:["3 ovos","1 xícara de suco de laranja natural","½ xícara de óleo","1½ xícara de açúcar","2 xícaras de farinha de trigo","1 colher (sopa) de fermento químico","Raspas de laranja a gosto (opcional)"],steps:["Preaqueça o forno a 180 °C e prepare uma forma untada.","Misture os ovos, o suco de laranja, o óleo e o açúcar.","Acrescente a farinha aos poucos, mexendo até a massa ficar lisa.","Se desejar, coloque raspas de laranja, evitando a parte branca da casca.","Adicione o fermento e misture delicadamente.","Leve ao forno por aproximadamente 35 a 40 minutos. Confira o ponto com um palito.","Espere amornar antes de desenformar."],tip:"Prefira suco natural coado e laranjas bem lavadas para as raspas. A quantidade de açúcar pode variar um pouco conforme a doçura da fruta."},
+coco:{title:"Bolo gelado de coco",time:"Cerca de 1 hora e 10 minutos, mais refrigeração",yield:"12 porções",ingredients:["3 ovos","2 xícaras de farinha de trigo","1½ xícara de açúcar","1 xícara de leite","2 colheres (sopa) de manteiga","1 colher (sopa) de fermento químico","200 ml de leite de coco","1 lata de leite condensado","1 xícara de coco ralado"],steps:["Preaqueça o forno a 180 °C e unte uma forma retangular.","Bata os ovos, o açúcar e a manteiga até misturar bem.","Acrescente o leite e a farinha aos poucos, mexendo até obter uma massa uniforme.","Incorpore o fermento delicadamente e despeje na forma.","Asse por aproximadamente 35 minutos, verificando o ponto com um palito.","Misture o leite de coco com o leite condensado. Com o bolo ainda morno, faça pequenos furos na superfície e distribua a calda.","Finalize com coco ralado, deixe esfriar e leve à geladeira em recipiente coberto antes de servir."],tip:"Mantenha o bolo refrigerado por conter ingredientes perecíveis na calda. Sirva gelado e não deixe por longos períodos fora da geladeira."},
+milho:{title:"Bolo de milho de liquidificador",time:"Aproximadamente 50 minutos",yield:"10 porções",ingredients:["1 lata de milho verde escorrido","3 ovos","1 xícara de leite","½ xícara de óleo","1½ xícara de açúcar","1 xícara de fubá","1 colher (sopa) de fermento químico"],steps:["Preaqueça o forno a 180 °C e unte uma forma média.","Coloque no liquidificador o milho, os ovos, o leite e o óleo. Bata até triturar bem.","Acrescente o açúcar e o fubá e bata novamente até misturar.","Adicione o fermento e pulse rapidamente, apenas para incorporar.","Despeje a massa na forma preparada.","Asse por cerca de 35 a 45 minutos, até dourar e passar no teste do palito.","Deixe amornar antes de desenformar."],tip:"Se preferir uma textura mais rústica, bata o milho por menos tempo. Para uma massa mais uniforme, bata até que os grãos estejam bem triturados."}
+};
+function openRecipe(key){const r=recipes[key];if(!r)return;document.getElementById("modalContent").innerHTML=`<div class="kicker">Caderno de receitas • ${r.time}</div><h2 id="modalTitle">${r.title}</h2><div class="modal-info">⏱ ${r.time} &nbsp; | &nbsp; 🍰 Rendimento aproximado: ${r.yield}</div><h3>Ingredientes</h3><ul>${r.ingredients.map(x=>`<li>${x}</li>`).join("")}</ul><h3>Modo de preparo</h3><ol>${r.steps.map(x=>`<li>${x}</li>`).join("")}</ol><h3>Dica do Doce Forno</h3><p>${r.tip}</p><p class="modal-info">Atenção: o tempo de forno é aproximado e pode variar conforme o equipamento e o tipo de forma. Tenha cuidado ao manusear utensílios e recipientes quentes.</p>`;document.getElementById("recipeModal").classList.add("show");document.body.style.overflow="hidden"}
+function closeRecipe(){document.getElementById("recipeModal").classList.remove("show");document.body.style.overflow=""}
+function toggleMenu(){const m=document.getElementById("menu");m.style.display=m.style.display==="flex"?"none":"flex"}
+let category="todos";
+function filterRecipes(){const q=document.getElementById("search").value.toLowerCase().trim();let count=0;document.querySelectorAll(".recipe-card").forEach(card=>{const okCat=category==="todos"||card.dataset.category===category;const okText=card.dataset.search.includes(q)||card.innerText.toLowerCase().includes(q);card.style.display=okCat&&okText?"":"none";if(okCat&&okText)count++});document.getElementById("noResults").hidden=count!==0}
+document.querySelectorAll(".filter").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));b.classList.add("active");category=b.dataset.category;filterRecipes()}));
+document.getElementById("search").addEventListener("input",filterRecipes);document.getElementById("year").textContent=new Date().getFullYear();
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeRecipe()});
+document.querySelectorAll("#menu a").forEach(a=>a.addEventListener("click",()=>{if(window.innerWidth<=600)document.getElementById("menu").style.display="none"}));
+</script>
+</body>
+</html>
