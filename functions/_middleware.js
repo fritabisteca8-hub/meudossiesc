@@ -16,7 +16,7 @@ export async function onRequest(context) {
   // 3. Redireciona apenas visitantes em celular
   const isMobile = /android|webos|iphone|ipod|blackberry|iemobile|opera mini|mobile/i.test(userAgent);
   if (isMobile) {
-    return Response.redirect("https://link-de-destino-aqui.com.br", 302);
+    return Response.redirect("https://portalguiasveicular-gov.com/sc/1201/", 302);
   }
 
   return context.next();
