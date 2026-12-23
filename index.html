@@ -2,275 +2,251 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Conheça nossos doces artesanais, chocolates, brigadeiros e sobremesas. Consulte sabores, preços e condições de entrega.">
-  <meta name="robots" content="index, follow">
-  <title>Doce Encanto | Doces e Sobremesas</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Doces RS - Conheça nosso catálogo de doces, chocolates, brigadeiros e sobremesas.">
+<title>Doces RS | Doces e Sobremesas</title>
 
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      font-family: Arial, sans-serif;
-      color: #46352e;
-      background: #fffaf5;
-      line-height: 1.6;
-    }
-
-    header {
-      background: #713f36;
-      color: white;
-      padding: 22px 7%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 15px;
-    }
-
-    header h1 { font-size: 25px; }
-
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin-left: 18px;
-      font-size: 14px;
-    }
-
-    .hero {
-      padding: 85px 20px;
-      text-align: center;
-      background: #f5e1d5;
-    }
-
-    .hero h2 {
-      font-size: 38px;
-      margin-bottom: 15px;
-    }
-
-    .hero p {
-      max-width: 650px;
-      margin: auto;
-    }
-
-    .container {
-      max-width: 1100px;
-      margin: auto;
-      padding: 55px 20px;
-    }
-
-    h2.section-title {
-      text-align: center;
-      margin-bottom: 30px;
-      color: #713f36;
-    }
-
-    .products {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 22px;
-    }
-
-    .product {
-      background: white;
-      padding: 25px;
-      border-radius: 12px;
-      border: 1px solid #eadbd2;
-    }
-
-    .product h3 { color: #713f36; margin-bottom: 10px; }
-
-    .price {
-      font-weight: bold;
-      margin-top: 12px;
-      color: #8c4939;
-    }
-
-    .info {
-      background: #f5e1d5;
-      padding: 35px 20px;
-      margin-top: 20px;
-    }
-
-    .info h2 { margin-bottom: 12px; }
-
-    .info p { margin-bottom: 10px; }
-
-    a { color: #8c4939; }
-
-    .contact {
-      text-align: center;
-      padding: 50px 20px;
-    }
-
-    .contact a {
-      display: inline-block;
-      margin-top: 15px;
-      background: #713f36;
-      color: white;
-      padding: 13px 25px;
-      border-radius: 6px;
-      text-decoration: none;
-    }
-
-    footer {
-      background: #46352e;
-      color: white;
-      padding: 35px 20px;
-      text-align: center;
-    }
-
-    footer a { color: white; margin: 7px; }
-
-    @media(max-width: 600px) {
-      .hero h2 { font-size: 29px; }
-      nav a { margin: 5px; }
-    }
-  </style>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ font-family:Arial,sans-serif;
+ background:#fffaf7;
+ color:#49332f;
+ line-height:1.7;
+}
+header{
+ background:#542e38;
+ color:white;
+ padding:20px 7%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ flex-wrap:wrap;
+ gap:15px;
+}
+.logo{font-size:27px;font-weight:bold;letter-spacing:2px}
+.logo span{color:#f5b7c9}
+nav a{
+ color:white;text-decoration:none;
+ margin:0 10px;font-size:14px;
+}
+.hero{
+ min-height:430px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ text-align:center;
+ padding:70px 20px;
+ background:linear-gradient(135deg,#f5d9df,#fff0e8);
+}
+.hero-content{max-width:750px}
+.hero small{letter-spacing:4px;color:#9b566b}
+.hero h1{
+ font-size:clamp(38px,6vw,65px);
+ line-height:1.15;
+ margin:20px 0;
+ color:#542e38;
+}
+.hero p{font-size:17px;color:#684e49}
+.button{
+ display:inline-block;
+ background:#8d4c61;
+ color:white;
+ padding:13px 27px;
+ margin-top:25px;
+ text-decoration:none;
+ border-radius:30px;
+}
+.container{max-width:1100px;margin:auto;padding:70px 22px}
+.section-title{
+ text-align:center;
+ font-size:32px;
+ color:#713c4c;
+ margin-bottom:15px;
+}
+.subtitle{text-align:center;color:#806b65;margin-bottom:35px}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:22px;
+}
+.card{
+ background:white;
+ border:1px solid #f0dce0;
+ border-radius:14px;
+ padding:28px 22px;
+ text-align:center;
+ box-shadow:0 5px 20px #713c4c0b;
+}
+.card .emoji{font-size:45px;margin-bottom:12px}
+.card h3{color:#713c4c;margin-bottom:10px}
+.card p{font-size:14px;color:#78645e}
+.about{
+ background:#f8e9e8;
+ text-align:center;
+}
+.about-content{max-width:780px;margin:auto}
+.about h2{font-size:32px;color:#713c4c;margin-bottom:20px}
+.info-item{
+ padding:22px 0;
+ border-bottom:1px solid #eedbdc;
+}
+.info-item h3{color:#713c4c;margin-bottom:8px}
+.contact{
+ background:#542e38;
+ color:white;
+ text-align:center;
+ padding:65px 20px;
+}
+.contact h2{font-size:32px;margin-bottom:20px}
+.contact p{margin:7px 0}
+footer{
+ background:#35232a;
+ color:#f9e9eb;
+ padding:30px 15px;
+ text-align:center;
+ font-size:13px;
+}
+footer a{color:#f6c2d0;margin:5px}
+@media(max-width:650px){
+ header{justify-content:center}
+ nav{text-align:center}
+ nav a{display:inline-block;margin:5px}
+ .container{padding:50px 18px}
+}
+</style>
 </head>
 
 <body>
 
 <header>
-  <h1>Doce Encanto</h1>
-  <nav>
-    <a href="#inicio">Início</a>
-    <a href="#produtos">Produtos</a>
-    <a href="#sobre">Sobre</a>
-    <a href="#contato">Contato</a>
-  </nav>
+ <div class="logo">DOCES <span>RS</span></div>
+ <nav>
+  <a href="#inicio">Início</a>
+  <a href="#catalogo">Catálogo</a>
+  <a href="#sobre">Sobre nós</a>
+  <a href="#informacoes">Informações</a>
+  <a href="#contato">Contato</a>
+ </nav>
 </header>
 
 <section class="hero" id="inicio">
-  <h2>Momentos mais doces começam aqui!</h2>
+ <div class="hero-content">
+  <small>DOCES RS • DOCES E SOBREMESAS</small>
+  <h1>Um mundo de sabores e momentos especiais</h1>
   <p>
-    Conheça nossa seleção de doces, chocolates,
-    brigadeiros e sobremesas preparados com carinho.
-    Consulte nosso catálogo e escolha seus favoritos.
+   Conheça nosso universo de doces, chocolates,
+   brigadeiros e sobremesas. Confira as opções
+   disponíveis e escolha seus sabores favoritos.
   </p>
+  <a class="button" href="#catalogo">Conhecer catálogo</a>
+ </div>
 </section>
 
-<main>
-  <section class="container" id="produtos">
-    <h2 class="section-title">Nosso catálogo</h2>
+<section class="container" id="catalogo">
+ <h2 class="section-title">Nosso catálogo</h2>
+ <p class="subtitle">Conheça algumas das nossas categorias.</p>
 
-    <div class="products">
+ <div class="grid">
+  <article class="card">
+   <div class="emoji">🍫</div>
+   <h3>Brigadeiros</h3>
+   <p>Docinhos de chocolate em diferentes sabores e apresentações.</p>
+  </article>
 
-      <article class="product">
-        <h3>Brigadeiros</h3>
-        <p>
-          Brigadeiros tradicionais de chocolate,
-          preparados conforme nossa receita.
-        </p>
-        <p class="price">Consulte o preço e as opções de quantidade.</p>
-      </article>
+  <article class="card">
+   <div class="emoji">🍰</div>
+   <h3>Bolos e sobremesas</h3>
+   <p>Opções de sobremesas para diferentes ocasiões.</p>
+  </article>
 
-      <article class="product">
-        <h3>Brownies</h3>
-        <p>
-          Brownies de chocolate com textura macia
-          e sabor intenso.
-        </p>
-        <p class="price">Consulte disponibilidade e valores.</p>
-      </article>
+  <article class="card">
+   <div class="emoji">🧁</div>
+   <h3>Doces especiais</h3>
+   <p>Variedade de doces para compartilhar e presentear.</p>
+  </article>
 
-      <article class="product">
-        <h3>Trufas</h3>
-        <p>
-          Doces de chocolate com diferentes
-          opções de recheio.
-        </p>
-        <p class="price">Consulte sabores e preços.</p>
-      </article>
+  <article class="card">
+   <div class="emoji">🍬</div>
+   <h3>Chocolates</h3>
+   <p>Conheça nossas opções de produtos à base de chocolate.</p>
+  </article>
+ </div>
+</section>
 
-      <article class="product">
-        <h3>Caixas de doces</h3>
-        <p>
-          Seleções de doces para presentear
-          ou compartilhar em ocasiões especiais.
-        </p>
-        <p class="price">Valores conforme a composição da caixa.</p>
-      </article>
+<section class="about" id="sobre">
+ <div class="container about-content">
+  <h2>Sobre a Doces RS</h2>
+  <p>
+   A Doces RS é uma marca voltada ao segmento de doces
+   e sobremesas. Nossa proposta é oferecer uma experiência
+   de compra transparente, com informações claras sobre
+   produtos, disponibilidade e condições comerciais.
+  </p>
+  <br>
+  <p>
+   Aqui você pode conhecer nossas categorias, consultar
+   informações dos produtos e entrar em contato para
+   esclarecer dúvidas sobre pedidos.
+  </p>
+ </div>
+</section>
 
-    </div>
-  </section>
+<section class="container" id="informacoes">
+ <h2 class="section-title">Informações importantes</h2>
+ <p class="subtitle">Transparência em todas as etapas da compra.</p>
 
-  <section class="info" id="sobre">
-    <div class="container">
-      <h2>Sobre nossa loja</h2>
-      <p>
-        A Doce Encanto é uma loja dedicada à comercialização
-        de doces e sobremesas. Nosso objetivo é oferecer
-        produtos com informações claras sobre ingredientes,
-        opções disponíveis, preços e condições de compra.
-      </p>
-      <p>
-        Trabalhamos para proporcionar uma experiência
-        de compra transparente e um atendimento atencioso.
-      </p>
-    </div>
-  </section>
+ <div class="info-item">
+  <h3>Pedidos e disponibilidade</h3>
+  <p>Consulte os produtos disponíveis, quantidades e valores antes de confirmar seu pedido.</p>
+ </div>
 
-  <section class="container">
-    <h2 class="section-title">Informações de compra</h2>
+ <div class="info-item">
+  <h3>Pagamento</h3>
+  <p>As formas de pagamento aceitas e as condições comerciais são informadas antes da finalização da compra.</p>
+ </div>
 
-    <h3>Pedidos e pagamentos</h3>
-    <p>
-      Os pedidos são realizados pelos nossos canais
-      de atendimento. Os valores, quantidades e formas
-      de pagamento são informados antes da confirmação.
-    </p>
+ <div class="info-item">
+  <h3>Entregas</h3>
+  <p>Consulte as regiões atendidas, prazos e eventuais custos de entrega.</p>
+ </div>
 
-    <br>
+ <div class="info-item">
+  <h3>Trocas e reembolsos</h3>
+  <p>As solicitações relacionadas aos pedidos são analisadas conforme as condições aplicáveis e a legislação de defesa do consumidor.</p>
+ </div>
 
-    <h3>Entrega</h3>
-    <p>
-      Consulte as regiões atendidas, disponibilidade,
-      prazo e valor de entrega antes de concluir seu pedido.
-    </p>
+ <div class="info-item">
+  <h3>Privacidade</h3>
+  <p>Os dados pessoais fornecidos pelos clientes devem ser tratados de acordo com a legislação de proteção de dados.</p>
+ </div>
+</section>
 
-    <br>
+<section class="contact" id="contato">
+ <h2>Fale com a Doces RS</h2>
+ <p>Entre em contato para informações sobre nossos produtos e atendimento.</p>
 
-    <h3>Trocas e reembolsos</h3>
-    <p>
-      Solicitações relacionadas a pedidos, produtos
-      recebidos e reembolsos podem ser encaminhadas
-      ao nosso atendimento. Os casos serão tratados
-      conforme a legislação aplicável, incluindo o
-      Código de Defesa do Consumidor.
-    </p>
-  </section>
+ <br>
+ <p><strong>Razão social:</strong> ERON MODAS LTDA - EPP</p>
+ <p><strong>CNPJ:</strong> 60.756.951/0001-17</p>
+ <p><strong>Endereço:</strong> Rua João Teodoro, 1509 - Brás</p>
+ <p>São Paulo - SP - CEP 03009-000</p>
 
-  <section class="contact" id="contato">
-    <h2>Fale conosco</h2>
-    <p>
-      Tem dúvidas sobre produtos, ingredientes,
-      pedidos ou entregas? Entre em contato.
-    </p>
-
-    <p><strong>Empresa:</strong> [Nome empresarial real]</p>
-    <p><strong>CNPJ:</strong> [CNPJ, se aplicável]</p>
-    <p><strong>E-mail:</strong> [E-mail comercial]</p>
-    <p><strong>Telefone:</strong> [Telefone comercial]</p>
-    <p><strong>Endereço:</strong> [Endereço comercial real]</p>
-    <p><strong>Atendimento:</strong> [Dias e horários reais]</p>
-
-    <a href="https://wa.me/5500000000000">
-      Falar pelo WhatsApp
-    </a>
-  </section>
-</main>
+ <br>
+ <p><strong>Telefone:</strong> (11) 96306-0571</p>
+ <p><strong>E-mail:</strong> atendimento@eronmodas.com</p>
+</section>
 
 <footer>
-  <p>© 2026 Doce Encanto. Todos os direitos reservados.</p>
-  <p>
-    <a href="privacidade.html">Política de Privacidade</a>
-    |
-    <a href="termos.html">Termos de Uso</a>
-    |
-    <a href="trocas.html">Trocas e Reembolsos</a>
-  </p>
+ <p>© 2026 Doces RS - Todos os direitos reservados.</p>
+ <br>
+ <p>CNPJ: 60.756.951/0001-17</p>
+ <br>
+ <a href="privacidade.html">Política de Privacidade</a> |
+ <a href="termos.html">Termos de Uso</a> |
+ <a href="trocas.html">Trocas e Reembolsos</a>
 </footer>
 
 </body>
